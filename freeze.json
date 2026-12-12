@@ -1,0 +1,33 @@
+{
+  "cohort": [
+    5708,
+    5268,
+    266,
+    4303,
+    7638,
+    2688,
+    8395,
+    3203,
+    7385,
+    7371,
+    2133,
+    5323,
+    6942,
+    6297,
+    1181,
+    6019
+  ],
+  "files": {
+    "PROTOCOL.md": "9e2e9824ad3e82bb1bd1fe49812fb0b571e3f690adcd9539bd15846c6b197416",
+    "PAPER_NOTES.md": "17dc44d2e8607cba7db0355ff5aa54e9baa293c72f9e727f572d7ee97caafd25",
+    "study.py": "baf78513e3960280a166ff47be813bc7f02748f7d0c6ff83e08857e4cb206b84",
+    "check_study.py": "43a1a3a99473e9ae2938efe0ccdb814d470c62ab422c222cc6350ad4639dbf78",
+    "analyze.py": "b44b95206d959b49d35f6504654698e0e758833b947e1d184e97f4d141ecb781",
+    "requirements.txt": "84fcbb71ad68f4057c78488ede2902ff01187660f238d0e2b09637324bc35cb6",
+    "sources/acquisition-manifest.json": "1cb6cf4011302224f08392140a51cab0f469e200951114b7031ae25487c3c9c2",
+    "sources/checkpoint-metadata.json": "2a2d5a359e2c6dbf1c5ea1f1835b863c8cb7b928d2b30647d0b0313b2c21c358",
+    "sources/reading-coverage.json": "7f441b8b90806d716acd7152cedc126a1748167f28d83bc61e34af6067bd3ee9"
+  },
+  "stage": "frozen_before_first_model_forward",
+  "protocol_version": 1
+}
