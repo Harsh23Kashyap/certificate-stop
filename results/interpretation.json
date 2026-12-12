@@ -1,0 +1,7 @@
+{
+  "interpretation": "No advantage over the registered shorter fixed-budget control on this small cohort.",
+  "fixed256_correct": 22,
+  "fixed256_budgeted_evaluations": 11392,
+  "stopped_actual_evaluations": 13696,
+  "scope": "256-vote frontier is a saved-prefix replay. Its inferred model-input count is not a separately measured runtime. All32correct-certificate comparisons with the long control tie; [0,0]bootstrap does not prove future equivalence."
+}

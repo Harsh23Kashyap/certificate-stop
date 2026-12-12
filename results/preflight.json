@@ -1,0 +1,9 @@
+{
+  "index_excluded_from_study": 0,
+  "max_absolute_logit_difference": 1.7881393432617188e-05,
+  "argmax_disagreements": 0,
+  "timing_64_seconds": 0.037946417010971345,
+  "gate_pass": true,
+  "torch": "2.15.0",
+  "platform": "macOS-26.6-arm64-arm-64bit"
+}

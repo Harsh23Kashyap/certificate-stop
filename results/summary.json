@@ -1,0 +1,52 @@
+{
+  "cases": 32,
+  "unique_images": 16,
+  "sigma": 0.25,
+  "requested_radius": 0.25,
+  "alpha": 0.001,
+  "mean_evaluated_example_saving": 0.8979980934223069,
+  "saving_image_cluster_bootstrap_95": [
+    0.7750238322211631,
+    0.9609151572926596
+  ],
+  "correct_certificate_rate_change": 0.0,
+  "change_image_cluster_bootstrap_95": [
+    0.0,
+    0.0
+  ],
+  "stopped_correct_certificates": 22,
+  "fixed_correct_certificates": 22,
+  "matched_terminal_correct_certificates": 22,
+  "gains": 0,
+  "losses": 0,
+  "wrong_class_certificates": 1,
+  "status_counts": {
+    "certified": 23,
+    "futile": 8,
+    "unresolved": 1
+  },
+  "actual_stopped_evaluations_including_selection": 13696,
+  "actual_fixed_evaluations_including_shared_selection": 134272,
+  "actual_total_model_examples_executed": 144768,
+  "stopped_seconds_excluding_selection": 2.0675112509925384,
+  "fixed_seconds_excluding_selection": 25.817765416024486,
+  "frontier_saved_prefix_replays": [
+    {
+      "n": 64,
+      "correct_certificates": 21
+    },
+    {
+      "n": 256,
+      "correct_certificates": 22
+    },
+    {
+      "n": 1024,
+      "correct_certificates": 22
+    },
+    {
+      "n": 4096,
+      "correct_certificates": 22
+    }
+  ],
+  "scope": "16 hash-selected CIFAR test images, two noise replicates. Per-case ideal Gaussian confidence, not cohort-wide or real-world safety. Prefix controls are replay; stopped/full arms actually executed. No algorithmic novelty claimed."
+}

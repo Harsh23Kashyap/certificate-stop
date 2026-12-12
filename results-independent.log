@@ -1,0 +1,1 @@
+{'pass': True, 'complete_cases': 32, 'independent_binomial_inversions': 200, 'all_stopped_predictions_match_full_prefix': True, 'scope': 'Count/arithmetic validation. Same scipy ecosystem but binomial tails, not beta quantiles. No independent neural implementation or finite-precision safety proof.'}
