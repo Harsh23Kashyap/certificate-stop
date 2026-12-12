@@ -16,5 +16,109 @@
   "scientific_execution_started": false,
   "model_archive_sha256": "833db0f5dab02091ed3e8412a25aa945fa84a34663bfd69ecc0f1051bb720eb0",
   "checkpoint_member": "models/cifar10/resnet110/noise_0.25/checkpoint.pth.tar",
-  "checkpoint_sha256": "193760503432bda898a8c1e7e344d6b207a322461f63492ca32cb0af3b94f8ef"
+  "checkpoint_sha256": "193760503432bda898a8c1e7e344d6b207a322461f63492ca32cb0af3b94f8ef",
+  "snapshot_note": "Acquisition snapshot frozen before first model forward; scientific_execution_started is the historical acquisition state, not current project status. See results/terminal.json.",
+  "dataset": {
+    "url": "https://www.cs.toronto.edu/~kriz/cifar-10-python.tar.gz",
+    "bytes": 170498071,
+    "md5": "c58f30108f718f92721af3b95e74349a",
+    "sha256": "6d958be074577803d12ecdefd02955f39262c83c16fe9348329d7fe0b5c001ce"
+  },
+  "reading_coverage": {
+    "main_paper_pages": 11,
+    "main_text_lines": 733,
+    "main_text_read_ranges": [
+      [
+        1,
+        255
+      ],
+      [
+        256,
+        510
+      ],
+      [
+        511,
+        733
+      ]
+    ],
+    "all_main_text_read": true,
+    "figures_visual": {
+      "main_pages": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        8
+      ],
+      "main_figures": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "supplement_pages": [
+        3,
+        6,
+        8,
+        14,
+        15,
+        16,
+        19,
+        22,
+        23
+      ],
+      "supplement_figures": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "all_figures_viewed": true,
+      "note": "Figure16 panels appear on supplementpage19 without conventional caption; inspected directly. All18figure IDs accounted for."
+    },
+    "supplement_pages": 23,
+    "supplement_read": "All1165layoutlinesread;visualfigurespending",
+    "source_pin": "78a4d949e4f627d000a78908e001f8ca66c92943",
+    "source_fully_read": [
+      "README.md",
+      "code/core.py",
+      "code/architectures.py",
+      "code/datasets.py",
+      "code/certify.py",
+      "code/archs/cifar_resnet.py",
+      "experiments.MD"
+    ],
+    "source_partial": [],
+    "license": "No standalone LICENSE found at source root; do not vendor original source/model weights without a license review",
+    "supplement_read_ranges": [
+      [
+        1,
+        270
+      ],
+      [
+        271,
+        540
+      ],
+      [
+        541,
+        850
+      ],
+      [
+        851,
+        1165
+      ]
+    ],
+    "all_supplement_text_read": true
+  }
 }
