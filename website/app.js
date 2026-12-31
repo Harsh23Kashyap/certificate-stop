@@ -184,12 +184,15 @@ function overview() {
     `Frozen protocol ${data.freeze_commit.slice(0, 7)} preceded model evaluation. The independent checker passed ${data.validation.independent_binomial_inversions} binomial inversions and all 32 stopped/full prefix checks. Correct-certificate change: ${(100 * s.correct_certificate_rate_change).toFixed(2)} percentage points; image-cluster interval ${s.change_image_cluster_bootstrap_95.map((x) => (100 * x).toFixed(2)).join(" to ")} points. ${s.wrong_class_certificates} stopped certificate${s.wrong_class_certificates === 1 ? "" : "s"} used the wrong class. All 32 paired indicators tie; a zero-width bootstrap interval does not establish future equivalence.`;
 }
 
-async function load() {
+async function load(retrying = false) {
+  const retry = byId("retry");
+  if (retrying && retry.getAttribute("aria-disabled") === "true") return;
+  if (retrying) retry.setAttribute("aria-disabled", "true");
   stop();
   data = undefined;
   byId("desk").hidden = true;
   byId("cohort").hidden = true;
-  byId("retry").hidden = true;
+  if (!retrying) retry.hidden = true;
   byId("load-state").textContent =
     "Loading saved predictions. No model runs in your browser.";
   byId("finding").textContent = "Loading the recorded study…";
@@ -206,11 +209,20 @@ async function load() {
     byId("load-state").textContent =
       "32 recorded runs loaded. No uploads, model execution or messages are sent.";
     render();
+    const focusResults = document.activeElement === retry;
+    retry.hidden = true;
+    if (focusResults) {
+      const heading = document.querySelector("h1");
+      heading.tabIndex = -1;
+      heading.focus();
+    }
   } catch (error) {
     byId("load-state").textContent =
       `Saved evidence could not load (${error.message}). Restore the connection and retry; no stale case is displayed.`;
     byId("finding").textContent = "Evidence unavailable.";
-    byId("retry").hidden = false;
+    retry.hidden = false;
+  } finally {
+    retry.removeAttribute("aria-disabled");
   }
 }
 
@@ -224,7 +236,7 @@ if (typeof document !== "undefined") {
       look = Number(l.dataset.look);
       render();
     }
-    if (event.target.closest("#retry")) load();
+    if (event.target.closest("#retry")) load(true);
     if (event.target.closest("#previous") && look > 0) {
       stop();
       look--;

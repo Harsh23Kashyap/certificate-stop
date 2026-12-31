@@ -617,6 +617,11 @@
           padding-bottom: 20px;
         }
       }
+
+      @media (max-width: 380px) {
+        .opening > *, .opening figure { min-width: 0; }
+        .opening h1, .opening p, .opening .action { overflow-wrap: anywhere; }
+      }
     </style>
     <script type="module" src="app.js"></script>
   </head>
