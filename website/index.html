@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-evidence-loading>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
@@ -434,6 +434,11 @@
       #retry {
         display: block;
       }
+      @media (scripting: enabled) {
+        [data-evidence-loading] :is(#study, #ui-content > footer) {
+          display: none;
+        }
+      }
       #retry[hidden],
       [hidden] {
         display: none !important;
@@ -623,7 +628,11 @@
         .opening h1, .opening p, .opening .action { overflow-wrap: anywhere; }
       }
     </style>
-    <script type="module" src="app.js"></script>
+    <script
+      type="module"
+      src="app.js"
+      onerror="document.documentElement.removeAttribute('data-evidence-loading')"
+    ></script>
   </head>
   <body>
     <a class="skip" href="#desk">Skip to evidence desk</a>
@@ -858,8 +867,8 @@
             >
           </p>
           <p>
-            Manual spoken-screen-reader, exhaustive contrast, OS reduced-motion
-            and Lighthouse checks are not claimed. Model weights, original
+            Spoken screen-reader use and a full manual contrast check remain
+            open. Model weights, original
             dataset images and third-party source files are not redistributed
             here.
           </p>

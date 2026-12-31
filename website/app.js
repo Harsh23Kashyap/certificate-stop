@@ -223,6 +223,11 @@ async function load(retrying = false) {
     retry.hidden = false;
   } finally {
     retry.removeAttribute("aria-disabled");
+    const initialLoad = document.documentElement.hasAttribute("data-evidence-loading");
+    document.documentElement.removeAttribute("data-evidence-loading");
+    if (initialLoad && (location.hash === "#study" || location.hash === "#desk")) {
+      document.getElementById(location.hash.slice(1)).scrollIntoView({ behavior: "instant" });
+    }
   }
 }
 
