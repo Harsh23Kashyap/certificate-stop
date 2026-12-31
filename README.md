@@ -1,5 +1,7 @@
 # Certificate Stop
 
+[Study website](https://harsh23kashyap.github.io/certificate-stop/)
+
 A small randomized-smoothing study and an evidence desk for inspecting stopped neural-model evaluations. The frozen question is whether early stopping saves work while retaining correctly classified target certificates. All 32 cases completed and passed independent validation. Stopping saves89.8% against the long 4,096-vote control with22/32 correct certificates, but the shorter 256-vote replay gets the same22 certificates at lower budget. See FINDINGS.md for the complete strong-control comparison and uncertainty.
 
 The prospectively frozen protocol is in PROTOCOL.md; source reading and implementation boundaries are in PAPER_NOTES.md and ATTRIBUTION.md. This is a device-adapted experiment with a released 2019 checkpoint, not a full paper reproduction, a novel theorem or a real-world safety system.
